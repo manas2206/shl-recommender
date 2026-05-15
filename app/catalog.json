@@ -1,0 +1,614 @@
+[
+  {
+    "name": "Occupational Personality Questionnaire (OPQ32)",
+    "url": "https://www.shl.com/solutions/products/assessments/personality-assessment/shl-occupational-personality-questionnaire-opq/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "The OPQ32 is SHL's flagship personality questionnaire measuring 32 personality characteristics relevant to workplace performance. It predicts job performance and potential across all levels and job families, covering relationships with people, thinking styles, and feelings and emotions."
+  },
+  {
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/solutions/products/assessments/personality-assessment/shl-occupational-personality-questionnaire-opq/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "OPQ32r is the remotely administered version of OPQ32, measuring 32 personality characteristics for workplace performance prediction. Suitable for selection and development at all professional levels."
+  },
+  {
+    "name": "Motivational Questionnaire (MQ)",
+    "url": "https://www.shl.com/solutions/products/assessments/personality-assessment/shl-motivation-questionnaire-mq/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "The MQ measures 18 dimensions of motivation, identifying what energizes and satisfies individuals at work. Used in selection, development, and career counselling to understand what drives candidates and employees."
+  },
+  {
+    "name": "RemoteWorkQ",
+    "url": "https://www.shl.com/solutions/products/assessments/personality-assessment/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "RemoteWorkQ assesses personality traits critical for effective remote working, including self-discipline, communication, digital literacy, and adaptability. Ideal for hiring and managing distributed teams."
+  },
+  {
+    "name": "Verify Numerical Reasoning",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Verify Numerical Reasoning assesses ability to understand and analyze numerical data presented in charts, graphs, and tables. Used for roles requiring data-driven decision-making. Available at multiple difficulty levels."
+  },
+  {
+    "name": "Verify Verbal Reasoning",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Verify Verbal Reasoning measures ability to evaluate written information and draw correct conclusions. Assesses critical reading and comprehension skills required in business and professional contexts."
+  },
+  {
+    "name": "Verify Inductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Verify Inductive Reasoning measures the ability to draw inferences and understand relationships between concepts. Assesses general intelligence and problem-solving ability without relying on language or numerical skills."
+  },
+  {
+    "name": "Verify Deductive Reasoning",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Verify Deductive Reasoning assesses the ability to use given information to draw logically sound conclusions. Tests structured logical thinking critical for analytical roles."
+  },
+  {
+    "name": "Verify Checking",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Verify Checking measures perceptual speed and accuracy in checking and comparing information. Suitable for clerical and administrative roles where attention to detail is critical."
+  },
+  {
+    "name": "Verify Calculation",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Verify Calculation tests basic arithmetic and numerical calculation speed and accuracy. Used for roles requiring fast and accurate numerical processing, such as banking, finance, and administration."
+  },
+  {
+    "name": "Verify Mechanical Comprehension",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Assesses understanding of mechanical principles and physical concepts. Appropriate for engineering, technical, and manufacturing roles requiring mechanical knowledge."
+  },
+  {
+    "name": "Verify Spatial Reasoning",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Measures ability to visualize and mentally manipulate 2D and 3D shapes. Used for technical, design, engineering, and architecture roles."
+  },
+  {
+    "name": "Verify Interactive - Numerical",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Interactive and adaptive numerical reasoning assessment designed for an engaging candidate experience. Mobile-optimized with scenario-based questions simulating real business data analysis."
+  },
+  {
+    "name": "Verify Interactive - Verbal",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Interactive and adaptive verbal reasoning assessment with a modern, engaging candidate experience. Mobile-first design with scenario-based reading comprehension questions."
+  },
+  {
+    "name": "Verify Interactive - Inductive",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Interactive and adaptive inductive reasoning assessment. Engaging format suitable for assessing general reasoning ability in graduate and professional hiring."
+  },
+  {
+    "name": "General Ability (Graduate) - Interactive",
+    "url": "https://www.shl.com/solutions/products/assessments/cognitive-assessments/",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Comprehensive cognitive ability assessment for graduate-level candidates combining verbal, numerical, and inductive reasoning. Designed for volume graduate hiring."
+  },
+  {
+    "name": "Situational Judgement Test (SJT)",
+    "url": "https://www.shl.com/solutions/products/assessments/behavioral-assessments/situation-judgement-tests-sjt/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B"],
+    "test_type_labels": ["Biodata & Situational Judgement"],
+    "description": "SJTs present realistic workplace scenarios and ask candidates to select the most effective response. Measures judgment, decision-making, and alignment with organizational values. Available for multiple job families and levels."
+  },
+  {
+    "name": "Work Strengths",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B"],
+    "test_type_labels": ["Biodata & Situational Judgement"],
+    "description": "Work Strengths is a biodata-based tool that assesses candidates' past experiences and achievements relevant to job performance. Structured to predict success in early-career and volume hiring contexts."
+  },
+  {
+    "name": "Universal Competency Framework (UCF)",
+    "url": "https://www.shl.com/solutions/products/assessments/behavioral-assessments/universal-competency-framework/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["C"],
+    "test_type_labels": ["Competencies"],
+    "description": "The UCF is a comprehensive, evidence-based framework of 20 competency areas mapped to performance across all job levels. Used to design assessments, interviews, and development plans."
+  },
+  {
+    "name": "SHL 360",
+    "url": "https://www.shl.com/solutions/products/360/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["D"],
+    "test_type_labels": ["Development & 360"],
+    "description": "SHL 360 collects multi-rater feedback from managers, peers, direct reports, and self-ratings to support leadership development. Linked to OPQ and UCF competency frameworks for rich developmental insights."
+  },
+  {
+    "name": "Graduate 8.0",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Cognitive ability battery for graduate candidates combining verbal, numerical, and abstract reasoning. Norm-referenced against graduate populations for accurate benchmarking."
+  },
+  {
+    "name": "Management and Graduate Item Bank (MGIB)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Comprehensive item bank providing verbal, numerical, and abstract reasoning assessments calibrated for management and graduate levels. Flexible and configurable for bespoke test designs."
+  },
+  {
+    "name": "Numerical Reasoning - Intermediate Level",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Numerical reasoning assessment calibrated for intermediate-level professional roles. Tests data interpretation and quantitative analysis appropriate for operational and administrative positions."
+  },
+  {
+    "name": "Verbal Reasoning - Intermediate Level",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Verbal reasoning assessment for intermediate-level roles. Measures reading comprehension and logical inference at a difficulty level appropriate for clerical, sales, and customer service positions."
+  },
+  {
+    "name": "Workplace English Test",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/language-evaluation/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Assesses English language proficiency in workplace contexts, covering reading, writing, listening, and grammar. Suitable for BPO, contact center, and international hiring where English fluency is critical."
+  },
+  {
+    "name": "SVAR - Spoken English",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/language-evaluation/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "SVAR (Spoken Verbal Ability Rater) is an automated spoken English proficiency test measuring pronunciation, fluency, and comprehension. Used for contact center, BPO, and customer-facing role hiring."
+  },
+  {
+    "name": "Coding Simulation - Python",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/coding-simulations/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S", "K"],
+    "test_type_labels": ["Simulations", "Knowledge & Skills"],
+    "description": "Hands-on coding simulation assessing Python programming proficiency. Candidates write and debug code in a realistic IDE environment. Evaluates code correctness, efficiency, and style."
+  },
+  {
+    "name": "Coding Simulation - Java",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/coding-simulations/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S", "K"],
+    "test_type_labels": ["Simulations", "Knowledge & Skills"],
+    "description": "Hands-on Java coding simulation assessing object-oriented programming, data structures, and algorithm design. Used for software engineering and Java developer hiring at all levels."
+  },
+  {
+    "name": "Coding Simulation - JavaScript",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/coding-simulations/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S", "K"],
+    "test_type_labels": ["Simulations", "Knowledge & Skills"],
+    "description": "JavaScript coding simulation evaluating front-end and back-end development skills including DOM manipulation, async programming, and modern ES6+ features."
+  },
+  {
+    "name": "Automata - Fix",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/coding-simulations/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S", "K"],
+    "test_type_labels": ["Simulations", "Knowledge & Skills"],
+    "description": "Automata Fix presents candidates with broken code to debug and fix. Tests real-world debugging skills across multiple programming languages. Suitable for developer and engineer roles."
+  },
+  {
+    "name": "Automata - Pro",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/coding-simulations/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S", "K"],
+    "test_type_labels": ["Simulations", "Knowledge & Skills"],
+    "description": "Advanced coding simulation requiring candidates to build complete solutions from scratch. Tests algorithmic thinking, software design, and proficiency across languages including Python, Java, C++, and SQL."
+  },
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Knowledge test assessing proficiency in Java 8 features including lambdas, streams, the new date/time API, and functional interfaces. Used for Java developer screening and benchmarking."
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Knowledge test for SQL proficiency covering SELECT queries, joins, aggregations, subqueries, and database design. Suitable for data analyst, database administrator, and developer roles."
+  },
+  {
+    "name": "Microsoft Excel (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Comprehensive Excel knowledge test covering formulas, pivot tables, data visualization, and advanced functions. Suitable for administrative, financial, and analytical roles."
+  },
+  {
+    "name": "Microsoft Word (New)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Tests proficiency in Microsoft Word including document formatting, styles, mail merge, and collaboration features. Used for administrative and clerical hiring."
+  },
+  {
+    "name": "Basic Computer Literacy",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Assesses fundamental computer skills including file management, internet navigation, and basic office software use. Appropriate for entry-level and clerical roles."
+  },
+  {
+    "name": "Technology Professional 8.0 Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "test_type_labels": ["Ability & Aptitude", "Personality & Behavior"],
+    "description": "Assessment solution for technology professionals combining cognitive ability and personality measurement. Calibrated for IT roles at mid-professional to manager levels."
+  },
+  {
+    "name": "Data Entry Speed and Accuracy",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Measures typing speed and accuracy for data entry roles. Tests keystrokes per hour and error rate under realistic data entry conditions."
+  },
+  {
+    "name": "Typing Speed and Accuracy",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Assesses words-per-minute typing speed and accuracy. Used for administrative, clerical, contact center, and secretarial roles."
+  },
+  {
+    "name": "Contact Center Simulation",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/call-center-simulations/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "test_type_labels": ["Simulations"],
+    "description": "Simulates real contact center tasks including call handling, multitasking, data lookup, and customer query resolution. Predicts performance for inbound and outbound contact center roles."
+  },
+  {
+    "name": "Customer Service Simulation",
+    "url": "https://www.shl.com/solutions/products/assessments/skills-and-simulations/call-center-simulations/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S"],
+    "test_type_labels": ["Simulations"],
+    "description": "Assesses customer service skills through realistic scenario-based simulations. Measures empathy, problem resolution, and communication quality for customer-facing roles."
+  },
+  {
+    "name": "Administrative Professional (new)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Comprehensive assessment for administrative professionals covering organization, communication, MS Office skills, and business writing. Benchmarked against administrative role populations."
+  },
+  {
+    "name": "Financial Professional Test",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Tests knowledge of financial principles, accounting concepts, and financial analysis. Suitable for banking, finance, and accounting roles at professional and graduate levels."
+  },
+  {
+    "name": "Sales Representative Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P"],
+    "test_type_labels": ["Biodata & Situational Judgement", "Personality & Behavior"],
+    "description": "Assessment for sales representative roles measuring persuasion, resilience, customer focus, and drive. Combines personality and situational judgment for accurate sales performance prediction."
+  },
+  {
+    "name": "Retail Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B"],
+    "test_type_labels": ["Biodata & Situational Judgement"],
+    "description": "Assessment designed for retail associate and supervisor hiring measuring customer service, teamwork, reliability, and sales ability. Validated on retail industry populations."
+  },
+  {
+    "name": "Healthcare Professional Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P"],
+    "test_type_labels": ["Biodata & Situational Judgement", "Personality & Behavior"],
+    "description": "Assessment for healthcare workers measuring patient care orientation, teamwork, communication, and stress resilience. Relevant for nursing, allied health, and clinical roles."
+  },
+  {
+    "name": "Manager / Supervisor Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P"],
+    "test_type_labels": ["Biodata & Situational Judgement", "Personality & Behavior"],
+    "description": "Evaluates leadership, decision-making, team management, and people skills for supervisory and managerial roles. Uses SJT and personality measures validated for management populations."
+  },
+  {
+    "name": "Graduate Managerial Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P", "B"],
+    "test_type_labels": ["Ability & Aptitude", "Personality & Behavior", "Biodata & Situational Judgement"],
+    "description": "Comprehensive assessment for graduate management trainee programs combining cognitive ability, personality, and situational judgment. Norm-referenced against global graduate populations."
+  },
+  {
+    "name": "Account Manager Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "P"],
+    "test_type_labels": ["Biodata & Situational Judgement", "Personality & Behavior"],
+    "description": "Assessment for account management roles measuring client relationship skills, commercial acumen, communication, and results orientation. Validated for B2B and B2C account management contexts."
+  },
+  {
+    "name": "Workplace Personality Inventory II (WPI II)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "Personality inventory measuring work-relevant traits across domains including achievement, adjustment, sociability, and conscientiousness. Provides occupational competency predictions linked to job families."
+  },
+  {
+    "name": "Customer Contact Styles Questionnaire (CCSQ)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "Personality questionnaire designed for customer-facing roles, measuring service orientation, composure, and interpersonal effectiveness. Used in contact center and retail hiring."
+  },
+  {
+    "name": "Customer Contact Aptitude Series (CCAS)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Aptitude battery for customer contact roles including verbal, numerical, and checking subtests calibrated at entry to mid-level difficulty. Used for volume contact center hiring."
+  },
+  {
+    "name": "Dependability & Safety Instrument (DSI)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "Assesses counterproductive work behaviors, safety compliance, and reliability. Used for frontline, manufacturing, and safety-critical roles to reduce workplace risk."
+  },
+  {
+    "name": "Safety Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["B", "K"],
+    "test_type_labels": ["Biodata & Situational Judgement", "Knowledge & Skills"],
+    "description": "Assesses safety awareness, risk perception, and rule adherence for industrial, manufacturing, and oil & gas roles. Includes situational scenarios relevant to safe workplace behavior."
+  },
+  {
+    "name": "Supervisory Skills Test",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Tests knowledge of supervisory practices including delegation, performance management, communication, and conflict resolution. Used for front-line supervisor and team leader roles."
+  },
+  {
+    "name": "Business Analyst Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "K"],
+    "test_type_labels": ["Ability & Aptitude", "Knowledge & Skills"],
+    "description": "Assessment for business analyst roles combining numerical and verbal reasoning with domain knowledge assessment covering requirements gathering, process analysis, and data interpretation."
+  },
+  {
+    "name": "Project Manager Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K", "B"],
+    "test_type_labels": ["Knowledge & Skills", "Biodata & Situational Judgement"],
+    "description": "Assessment for project management roles covering planning, risk management, stakeholder communication, and delivery. Includes situational judgment and knowledge components."
+  },
+  {
+    "name": "Global Skills Assessment (GSA)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Broad knowledge and skills assessment adaptable across multiple domains and job families. Covers professional competencies, domain knowledge, and applied thinking relevant to global enterprise roles."
+  },
+  {
+    "name": "Calculation (Entry Level)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Entry-level arithmetic and calculation test for basic math operations. Used for operational, warehouse, and clerical roles where fundamental numeric processing is required."
+  },
+  {
+    "name": "Abstract Reasoning",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A"],
+    "test_type_labels": ["Ability & Aptitude"],
+    "description": "Tests non-verbal abstract reasoning by identifying patterns and rules in sequences of shapes. A culture-fair measure of general learning ability applicable across job levels."
+  },
+  {
+    "name": "Personality and Preference Inventory (PAPI)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P"],
+    "test_type_labels": ["Personality & Behavior"],
+    "description": "PAPI measures 20 personality dimensions relevant to workplace behavior including leadership, work pace, and interpersonal style. Available in normative (PAPI-N) and ipsative (PAPI-I) formats."
+  },
+  {
+    "name": "High Potential Profile",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P", "A"],
+    "test_type_labels": ["Personality & Behavior", "Ability & Aptitude"],
+    "description": "Identifies high potential individuals using personality traits and cognitive markers linked to leadership agility, learning orientation, and career aspiration. Used in succession planning and talent review."
+  },
+  {
+    "name": "Leadership Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["P", "C"],
+    "test_type_labels": ["Personality & Behavior", "Competencies"],
+    "description": "Comprehensive leadership assessment measuring executive personality characteristics, competency alignment, and leadership potential. Used for senior hire assessment and leader development programs."
+  },
+  {
+    "name": "Dispatcher Assessment (new)",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["S", "K"],
+    "test_type_labels": ["Simulations", "Knowledge & Skills"],
+    "description": "Simulation-based assessment for dispatch roles measuring multi-tasking, prioritization, communication, and decision-making under pressure. Validated for transportation and logistics dispatcher hiring."
+  },
+  {
+    "name": "Credit and Collections Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K", "B"],
+    "test_type_labels": ["Knowledge & Skills", "Biodata & Situational Judgement"],
+    "description": "Assesses knowledge of credit evaluation, collections practices, and financial regulation compliance. Used for collections, credit risk, and banking operations roles."
+  },
+  {
+    "name": "Insurance Professional Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K"],
+    "test_type_labels": ["Knowledge & Skills"],
+    "description": "Knowledge assessment for insurance industry professionals covering underwriting, claims, policy management, and regulatory compliance. Normed on insurance sector populations."
+  },
+  {
+    "name": "Telecommunications Assessment",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["K", "S"],
+    "test_type_labels": ["Knowledge & Skills", "Simulations"],
+    "description": "Assessment for telecommunications roles covering technical knowledge, customer service scenarios, and troubleshooting simulations. Used for field technician and support role selection."
+  },
+  {
+    "name": "General Management Solution",
+    "url": "https://www.shl.com/solutions/products/product-catalog/",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "test_types": ["A", "P"],
+    "test_type_labels": ["Ability & Aptitude", "Personality & Behavior"],
+    "description": "Combined cognitive and personality assessment for general management roles. Benchmarked against manager-level populations with competency-based reporting."
+  }
+]
